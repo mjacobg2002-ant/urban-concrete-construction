@@ -1,5 +1,5 @@
 /* =====================================================================
-   Urban Concrete and Construction — homepage interactions
+   Concrete Company demo — homepage interactions
    Minimal, dependency-free, accessible.
    ===================================================================== */
 (function () {
@@ -95,16 +95,13 @@
       var name = form.querySelector("#f-name");
       var phone = form.querySelector("#f-phone");
       if (!name.value.trim() || !phone.value.trim()) {
-        if (status) { status.textContent = "Please add your name and a phone number so we can reach you."; status.removeAttribute("data-state"); }
+        if (status) { status.textContent = "Please add a name and phone number to try the demo form."; status.removeAttribute("data-state"); }
         (!name.value.trim() ? name : phone).focus();
         return;
       }
-      if (typeof window.va === "function") {
-        window.va("event", { name: "estimate_request", data: { project_type: (form.querySelector("#f-type") || {}).value || "" } });
-      }
       if (status) {
         status.setAttribute("data-state", "ok");
-        status.textContent = "Thanks — this is a demo form. Connect it to email or a CRM to start receiving requests. Or call 703-626-1684.";
+        status.textContent = "Thanks! This is a demo form, so nothing was sent or saved. On the live site, requests go straight to your inbox.";
       }
       form.reset();
     });

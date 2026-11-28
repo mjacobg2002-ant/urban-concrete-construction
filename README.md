@@ -1,11 +1,11 @@
-# Concrete Company — demo homepage
+# Empire Concrete — demo homepage
 
-A generic demo homepage for a **concrete / construction contractor**, built by
-Kind Supply Digital to show prospects what their new site could look like.
+Demo homepage for **Empire Concrete** (Horry County, SC), built by Kind Supply Digital
+from the `urban-concrete-construction` template to show what their new site could look like.
 
-This is a **concept site**: it uses the placeholder name "Concrete Company", stock
-photography, and placeholder service areas. It has no real phone number, email, address,
-logo, license numbers or reviews, and its estimate form sends and stores nothing.
+Uses Empire Concrete's own logo, services, about text, service area and the customer review
+from their Square site (my-business-107288-106562.square.site). Photos are stock. No phone
+number is shown (none was listed), and the quote form sends and stores nothing.
 
 ## What's on the page
 Hero (background video) · trust strip · intro · 10 services · project gallery ·
@@ -17,8 +17,7 @@ before/after slider · repair & restoration · residential vs. commercial · why
   `X-Robots-Tag` header in `vercel.json`. Keep them.
 - Small **"Concept by Kind Supply Digital"** label (bottom-left) and footer note. Keep them.
 - **No real contact details.** No phone, email, address or `tel:` / `mailto:` links.
-- **Stock photos only** (`assets/img/`, `assets/video/`), never a prospect's photos or logo
-  without permission.
+- **Stock photos** (`assets/img/`, `assets/video/`); logo is `assets/img/empire-logo.png`.
 - **Form is a placeholder.** Fields have no `name` attributes and the submit handler only
   shows a "this is a demo" message.
 

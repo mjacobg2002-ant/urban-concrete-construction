@@ -1,4 +1,4 @@
-# Concrete Company — demo homepage
+# Kona Concrete LLC — demo homepage (from the Concrete Company template)
 
 A generic demo homepage for a **concrete / construction contractor**, built by
 Kind Supply Digital to show prospects what their new site could look like.

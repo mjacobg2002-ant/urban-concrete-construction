@@ -590,3 +590,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   font: 500 .72rem/1.3 var(--font-body, Inter, system-ui, sans-serif); letter-spacing: .02em;
   pointer-events: none; max-width: calc(100vw - 24px);
 }
+
+/* Kona: 7 services — CTA fills the last two cells on wide screens */
+@media (min-width: 601px) { .services__grid .svc--cta { grid-column: span 2; } }
